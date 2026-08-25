@@ -193,6 +193,16 @@ Place the resulting `model.joblib` next to `main.py` (or the executable) and the
 
 ---
 
+## Credits
+
+Project conception, system architecture, and hardware testing by **Yichen Liang** (Henan University of Science and Technology,CHINA).
+
+Algorithm design, implementation, and software validation by **Zihan Zhao** (Penn State University,United States). Fell free to ask if you have any questions through GitHub OR email: zihan_z64@outlook.com
+
+Generative AI tools were used in parts of this project.
+
+---
+
 ## License
 
 [MIT](LICENSE)
