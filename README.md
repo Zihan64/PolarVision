@@ -197,7 +197,9 @@ Place the resulting `model.joblib` next to `main.py` (or the executable) and the
 
 Project conception, system architecture, and hardware testing by **Yichen Liang** (Henan University of Science and Technology,CHINA).
 
-Algorithm design, implementation, and software validation by **Zihan Zhao** (Penn State University,United States). Fell free to ask if you have any questions through GitHub OR email: zihan_z64@outlook.com
+Algorithm design, implementation, and software validation by **Zihan Zhao** (Penn State University,United States). 
+
+Fell free to ask if you have any questions through GitHub OR email: zihan_z64@outlook.com and yichenliang17@gmail.com.
 
 Generative AI tools were used in parts of this project.
 
