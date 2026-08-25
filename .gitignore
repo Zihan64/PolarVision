@@ -1,0 +1,43 @@
+# ---- PyInstaller build artifacts ----
+build/
+dist/
+*.spec.bak
+
+# ---- Virtual environments ----
+venv/
+env/
+ENV/
+.venv/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# ---- Runtime output ----
+reports/
+_test_reports/
+_real_test/
+_perf_test/
+snapshots/
+
+# ---- Trained models (usually too large / user-specific) ----
+*.joblib
+*.pkl
+
+# ---- IDE / editor ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- OS ----
+.DS_Store
+__MACOSX/
+Thumbs.db
+desktop.ini
